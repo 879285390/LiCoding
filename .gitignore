@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.env
+*.log
+.licode/
+.licoding/
+.licode/config.json
+.licoding/config.json
+.licoding/hooks.local.yaml
